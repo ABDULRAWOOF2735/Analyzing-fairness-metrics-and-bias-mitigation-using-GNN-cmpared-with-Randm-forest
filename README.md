@@ -116,7 +116,7 @@ Here p₀ and p₁ are the mean predicted probabilities for training users of ge
 | GCN | 0.5932 | 0.5857 | 0.7654 | 0.6636 |
 | Fair GCN | 0.5934 | 0.5859 | 0.7654 | 0.6637 |
 
-![Performance comparison](images/performance.png)
+<img width="1350" height="675" alt="performance" src="https://github.com/user-attachments/assets/89e1b6c2-1ea5-40e5-a90d-3944cf6f8b6c" />
 
 ### 2. Fairness
 
@@ -126,7 +126,8 @@ Here p₀ and p₁ are the mean predicted probabilities for training users of ge
 | GCN | 0.0184 | 0.0065 | 0.0065 |
 | Fair GCN | 0.0188 | 0.0065 | 0.0068 |
 
- 
+ <img width="1350" height="675" alt="fairness" src="https://github.com/user-attachments/assets/6063ac30-356d-4af0-a187-8558694f2d40" />
+
 
 ### 3. Key Findings
 
