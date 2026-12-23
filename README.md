@@ -126,7 +126,7 @@ Here p₀ and p₁ are the mean predicted probabilities for training users of ge
 | GCN | 0.0184 | 0.0065 | 0.0065 |
 | Fair GCN | 0.0188 | 0.0065 | 0.0068 |
 
-![Fairness comparison](images/fairness.png)
+ 
 
 ### 3. Key Findings
 
